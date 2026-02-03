@@ -1,0 +1,19 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f4f4f4;
+}
+
+canvas {
+  border: 2px solid black;
+  cursor: crosshair;
+}
+
+.controls {
+  margin-top: 10px;
+}
+
+button, select, input {
+  padding: 6px;
+  margin: 5px;
+}
